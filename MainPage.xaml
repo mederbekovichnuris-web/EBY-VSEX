@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EBY_VSEX.MainPage"
+             Title="EBY VSEX"
+             BackgroundColor="#090909">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <VerticalStackLayout Spacing="3">
+                <Label Text="EBY VSEX" FontSize="30" FontAttributes="Bold" TextColor="#FF304F" />
+                <Label Text="ANDROID CONFIGURATION PANEL" FontSize="11" CharacterSpacing="2"
+                       TextColor="#A9A1A4" />
+            </VerticalStackLayout>
+
+            <Border BackgroundColor="#171214" Stroke="#702033" StrokeThickness="1"
+                    StrokeShape="RoundRectangle 18" Padding="16">
+                <VerticalStackLayout Spacing="6">
+                    <HorizontalStackLayout>
+                        <Label Text="DEMO PROFILE" TextColor="#FF6A80" FontAttributes="Bold"
+                               HorizontalOptions="StartAndExpand" />
+                        <Label Text="LOCAL ONLY" TextColor="#64DCA0" FontSize="11" />
+                    </HorizontalStackLayout>
+                    <Label Text="ClientMod-style settings preview" TextColor="White" FontSize="18"
+                           FontAttributes="Bold" />
+                    <Label Text="This app stores display preferences only. It does not read game memory, attach to a game, or draw over other players."
+                           TextColor="#BDB5B8" FontSize="12" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="VISUAL OPTIONS" TextColor="White" FontSize="16" FontAttributes="Bold" />
+
+            <Border BackgroundColor="#171214" Stroke="#382329" StrokeShape="RoundRectangle 14" Padding="14">
+                <VerticalStackLayout Spacing="14">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Box preview" TextColor="White" VerticalOptions="Center" />
+                        <Switch x:Name="BoxSwitch" Grid.Column="1" OnColor="#FF304F" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Name labels preview" TextColor="White" VerticalOptions="Center" />
+                        <Switch x:Name="NameSwitch" Grid.Column="1" OnColor="#FF304F" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Distance labels preview" TextColor="White" VerticalOptions="Center" />
+                        <Switch x:Name="DistanceSwitch" Grid.Column="1" OnColor="#FF304F" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Skeleton preview" TextColor="White" VerticalOptions="Center" />
+                        <Switch x:Name="SkeletonSwitch" Grid.Column="1" OnColor="#FF304F" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="FPS counter" TextColor="White" VerticalOptions="Center" />
+                        <Switch x:Name="FpsSwitch" Grid.Column="1" OnColor="#FF304F" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="APPEARANCE" TextColor="White" FontSize="16" FontAttributes="Bold" />
+            <Border BackgroundColor="#171214" Stroke="#382329" StrokeShape="RoundRectangle 14" Padding="14">
+                <VerticalStackLayout Spacing="8">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Preview opacity" TextColor="White" />
+                        <Label x:Name="OpacityValue" Text="80%" TextColor="#FF6A80" />
+                    </Grid>
+                    <Slider x:Name="OpacitySlider" Minimum="10" Maximum="100" Value="80"
+                            MinimumTrackColor="#FF304F" MaximumTrackColor="#55464B"
+                            ThumbColor="#FF304F" />
+                    <Label Text="Accent color" TextColor="#BDB5B8" FontSize="12" />
+                    <HorizontalStackLayout Spacing="10">
+                        <Button Text="RED" BackgroundColor="#FF304F" TextColor="White"
+                                CornerRadius="10" Clicked="RedClicked" />
+                        <Button Text="PINK" BackgroundColor="#D94680" TextColor="White"
+                                CornerRadius="10" Clicked="PinkClicked" />
+                        <Button Text="WHITE" BackgroundColor="#EAEAEA" TextColor="#111111"
+                                CornerRadius="10" Clicked="WhiteClicked" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="SAVE SETTINGS" BackgroundColor="#FF304F" TextColor="White"
+                    FontAttributes="Bold" CornerRadius="12" HeightRequest="52" Clicked="SaveClicked" />
+            <Label x:Name="StatusLabel" Text="Settings are stored on this device."
+                   TextColor="#A9A1A4" FontSize="12" HorizontalTextAlignment="Center" />
+            <Label Text="DROP.PROMPT  •  VERSION 1.0" TextColor="#625A5D" FontSize="10"
+                   HorizontalTextAlignment="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
